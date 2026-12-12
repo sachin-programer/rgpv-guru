@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RGPV Guru provides first-year CSE and AI-ML study resources: unit-wise revision questions, previous-year paper links, syllabus references and exam-writing examples.">
+  <meta name="theme-color" content="#211b4c">
+  <title>RGPV Guru | Your B.Tech Study Companion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="RGPV Guru home">
+      <span class="brand-mark">RG</span>
+      <span>RGPV <b>GURU</b><small>Your B.Tech Study Companion</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#resources">Resources</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">STUDY SMART • SCORE CONFIDENTLY</span>
+        <h1>Your RGPV preparation,<br><em>all in one place.</em></h1>
+        <p>Find previous-year papers, syllabus, important questions, exam-writing guidance and teacher recommendations.</p>
+        <a class="primary-btn" href="#resources">Explore resources <span>↘</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="book">R<span>G</span><small>STUDY<br>SMART</small></div>
+        <div class="floating f-one">PYQ</div><div class="floating f-two">7 MARKS</div>
+        <div class="floating f-three">CSE · AI-ML</div>
+      </div>
+    </section>
+
+    <section class="selector-section" id="resources">
+      <div class="section-heading">
+        <div><span class="eyebrow">START HERE</span><h2>Choose your study path</h2></div>
+        <p>Abhi CSE aur AI-ML ke 1st & 2nd semester ke liye.</p>
+      </div>
+      <div class="selector-grid">
+        <label class="field"><span>Branch</span>
+          <select id="branchSelect"><option value="CSE">Computer Science (CSE)</option><option value="AIML">Artificial Intelligence & ML (AI-ML)</option></select>
+        </label>
+        <label class="field"><span>Semester</span>
+          <select id="semesterSelect"><option value="1">1st Semester</option><option value="2">2nd Semester</option></select>
+        </label>
+      </div>
+      <div class="selection-note" id="selectionNote">Showing CSE · 1st Semester resources</div>
+    </section>
+
+    <section class="resource-section">
+      <div class="section-heading">
+        <div><span class="eyebrow">THE RESOURCE HUB</span><h2>Everything you need to prepare</h2></div>
+        <span class="count-pill">05 SECTIONS</span>
+      </div>
+      <div class="resource-grid" id="resourceGrid">
+        <article class="resource-card card-purple" data-section="pyq">
+          <div class="card-top"><span class="card-icon">▤</span><span class="card-number">01</span></div>
+          <h3>Previous Year Papers</h3><p>Last 5 years ke question papers, subject-wise.</p><button class="text-btn" data-open="pyq">Explore papers <span>→</span></button>
+        </article>
+        <article class="resource-card card-blue" data-section="syllabus">
+          <div class="card-top"><span class="card-icon">▧</span><span class="card-number">02</span></div>
+          <h3>Syllabus</h3><p>First year ka syllabus, saari branches ke liye.</p><button class="text-btn" data-open="syllabus">View syllabus <span>→</span></button>
+        </article>
+        <article class="resource-card card-orange" data-section="important">
+          <div class="card-top"><span class="card-icon">✦</span><span class="card-number">03</span></div>
+          <h3>Important Questions</h3><p>Unit-wise aur chapter-wise important questions.</p><button class="text-btn" data-open="important">Study questions <span>→</span></button>
+        </article>
+        <article class="resource-card card-green" data-section="writing">
+          <div class="card-top"><span class="card-icon">✎</span><span class="card-number">04</span></div>
+          <h3>Exam Writing Guide</h3><p>7-mark answer format, presentation tips aur sample structure.</p><button class="text-btn" data-open="writing">Open guide <span>→</span></button>
+        </article>
+        <article class="resource-card card-pink" data-section="teachers">
+          <div class="card-top"><span class="card-icon">▶</span><span class="card-number">05</span></div>
+          <h3>Best Teacher & Study Guide</h3><p>Subject-wise recommended teachers and learning resources.</p><button class="text-btn" data-open="teachers">Find a teacher <span>→</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="detail-panel" id="detailPanel" hidden>
+      <div class="detail-header">
+        <div><span class="eyebrow" id="detailEyebrow">RESOURCE</span><h2 id="detailTitle">Section</h2></div>
+        <button class="close-btn" id="closeDetail" aria-label="Close section">✕</button>
+      </div>
+      <p id="detailIntro" class="detail-intro"></p>
+      <div id="detailContent"></div>
+    </section>
+
+    <section class="about-strip" id="about">
+      <div><span class="eyebrow">BUILT FOR RGPV STUDENTS</span><h2>Study together. Grow together.</h2></div>
+      <p>RGPV Guru is an independent student resource project. Always verify official syllabus, exam dates and notices from RGPV before relying on them.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#" aria-label="RGPV Guru home"><span class="brand-mark">RG</span><span>RGPV <b>GURU</b><small>Made for students, one step at a time.</small></span></a>
+    <span>© <span id="year"></span> RGPV Guru</span>
+    <p class="footer-disclaimer">Independent student project. Not affiliated with or officially endorsed by RGPV. External links belong to their respective owners. Verify the current syllabus and notices through the university.</p>
+  </footer>
+  <script src="important-questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
