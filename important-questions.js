@@ -4,6 +4,7 @@ const IMPORTANT_QUESTIONS = {
     "name": "Engineering Chemistry",
     "branch": "CSE",
     "semester": "1",
+    "mappings": [{"branch": "CSE", "semester": "1"}, {"branch": "AIML", "semester": "2"}],
     "units": [
       [
         "Water – Analysis, Treatments and Industrial Applications",
@@ -79,8 +80,9 @@ const IMPORTANT_QUESTIONS = {
   },
   "BT-102": {
     "name": "Mathematics-I",
-    "branch": "AIML",
+    "branch": "CSE",
     "semester": "1",
+    "mappings": [{"branch": "CSE", "semester": "1"}, {"branch": "CSE", "semester": "2"}, {"branch": "AIML", "semester": "1"}, {"branch": "AIML", "semester": "2"}],
     "units": [
       [
         "Calculus",
@@ -138,6 +140,7 @@ const IMPORTANT_QUESTIONS = {
     "name": "English for Communication",
     "branch": "CSE",
     "semester": "1",
+    "mappings": [{"branch": "CSE", "semester": "1"}, {"branch": "AIML", "semester": "2"}],
     "units": [
       [
         "Identifying Common Errors in Writing",
@@ -195,6 +198,7 @@ const IMPORTANT_QUESTIONS = {
     "name": "Basic Electrical & Electronics Engineering",
     "branch": "CSE",
     "semester": "1",
+    "mappings": [{"branch": "CSE", "semester": "1"}, {"branch": "AIML", "semester": "2"}],
     "units": [
       [
         "DC Circuits",
@@ -252,6 +256,7 @@ const IMPORTANT_QUESTIONS = {
     "name": "Engineering Graphics",
     "branch": "CSE",
     "semester": "1",
+    "mappings": [{"branch": "CSE", "semester": "1"}, {"branch": "AIML", "semester": "2"}],
     "units": [
       [
         "Introduction to Engineering Drawing",
@@ -308,7 +313,8 @@ const IMPORTANT_QUESTIONS = {
   "BT-201": {
     "name": "Engineering Physics",
     "branch": "AIML",
-    "semester": "2",
+    "semester": "1",
+    "mappings": [{"branch": "AIML", "semester": "1"}, {"branch": "CSE", "semester": "2"}],
     "units": [
       [
         "Wave Nature of Particles and Schrödinger Equation",
@@ -365,7 +371,8 @@ const IMPORTANT_QUESTIONS = {
   "BT-202": {
     "name": "Mathematics-II",
     "branch": "CSE",
-    "semester": "2",
+    "semester": "1",
+    "mappings": [{"branch": "CSE", "semester": "1"}, {"branch": "CSE", "semester": "2"}, {"branch": "AIML", "semester": "1"}, {"branch": "AIML", "semester": "2"}],
     "units": [
       [
         "Ordinary Differential Equations-I",
@@ -422,7 +429,8 @@ const IMPORTANT_QUESTIONS = {
   "BT-203": {
     "name": "Basic Mechanical Engineering",
     "branch": "AIML",
-    "semester": "2",
+    "semester": "1",
+    "mappings": [{"branch": "AIML", "semester": "1"}, {"branch": "CSE", "semester": "2"}],
     "units": [
       [
         "Engineering Materials",
@@ -479,7 +487,8 @@ const IMPORTANT_QUESTIONS = {
   "BT-204": {
     "name": "Basic Civil Engineering & Mechanics",
     "branch": "AIML",
-    "semester": "2",
+    "semester": "1",
+    "mappings": [{"branch": "AIML", "semester": "1"}, {"branch": "CSE", "semester": "2"}],
     "units": [
       [
         "Building Materials and Construction",
@@ -536,7 +545,8 @@ const IMPORTANT_QUESTIONS = {
   "BT-205": {
     "name": "Basic Computer Engineering",
     "branch": "AIML",
-    "semester": "2",
+    "semester": "1",
+    "mappings": [{"branch": "AIML", "semester": "1"}, {"branch": "CSE", "semester": "2"}],
     "units": [
       [
         "Computer Fundamentals and Operating System",

@@ -94,7 +94,7 @@ semesterSelect.addEventListener("change", updateSelection);
 function showImportantQuestions() {
   const branch = branchSelect.value;
   const semester = semesterSelect.value;
-  const subjects = Object.entries(IMPORTANT_QUESTIONS).filter(([, subject]) => subject.branch === branch && subject.semester === semester);
+  const subjects = Object.entries(IMPORTANT_QUESTIONS).filter(([, subject]) => subject.mappings ? subject.mappings.some(mapping => mapping.branch === branch && mapping.semester === semester) : subject.branch === branch && subject.semester === semester);
   detailTitle.textContent = "Unit-wise Important Questions";
   detailEyebrow.textContent = "PASS-FOCUSED REVISION";
   detailIntro.innerHTML = `<div class="pass-note"><strong>PASS-FOCUSED REVISION LIST</strong><br>These questions are for revision guidance only. They are not guaranteed exam questions or a guarantee of passing. For better marks, study the complete syllabus as well.</div>`;
